@@ -1,0 +1,93 @@
+@media print {
+    /* preparing for printing */
+    @page {
+        size: A4 portrait;
+        margin: 12mm;
+    }
+
+    /* hiding non-important things*/
+    header, 
+    nav, 
+    footer, 
+    .no-print, 
+    #media-gallery, 
+    #grant-form, 
+    #advice-form,
+    video, 
+    audio, 
+    form, 
+    button {
+        display: none !important;
+    }
+
+    /* genel page */
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 10.5pt !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* deleting background image */
+    .hero-section {
+        background: none !important;
+        min-height: auto !important;
+        padding: 0 !important;
+        margin-bottom: 15px !important;
+    }
+
+    .hero-overlay {
+        background: none !important;
+        box-shadow: none !important;
+        color: #000000 !important;
+        padding: 0 0 10px 0 !important;
+        border-bottom: 2px solid #000000 !important;
+        border-radius: 0 !important;
+    }
+
+    /* fixing cards*/
+    .custom-card, .card {
+        box-shadow: none !important;
+        border: 1px solid #999999 !important;
+        background: #ffffff !important;
+        page-break-inside: avoid;
+    }
+
+    /* fixing table */
+    .table-responsive {
+        overflow: visible !important;
+        padding: 0 !important;
+        border: none !important;
+    }
+
+    table {
+        width: 100% !important;
+        table-layout: fixed !important;
+        border-collapse: collapse !important;
+        font-size: 9pt !important;
+    }
+
+    th, td {
+        border: 1px solid #000000 !important;
+        color: #000000 !important;
+        padding: 5px 6px !important;
+        word-wrap: break-word !important;
+        overflow-wrap: break-word !important;
+    }
+
+    /* preparing badges for printers*/
+    .badge {
+        border: 1px solid #000000 !important;
+        color: #000000 !important;
+        background: transparent !important;
+        font-weight: bold !important;
+    }
+}
